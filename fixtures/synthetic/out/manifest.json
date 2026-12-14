@@ -1,0 +1,135 @@
+{
+  "generator": "fixtures/synthetic/generate.py",
+  "seed": 42,
+  "rateHz": 8000,
+  "durationMs": 131000,
+  "voices": {
+    "agent": "Mónica",
+    "customer": "Eddy (Spanish (Spain))"
+  },
+  "groundTruth": [
+    {
+      "startMs": 600,
+      "endMs": 4540,
+      "role": "agent"
+    },
+    {
+      "startMs": 5200,
+      "endMs": 10122,
+      "role": "customer"
+    },
+    {
+      "startMs": 11500,
+      "endMs": 16295,
+      "role": "agent"
+    },
+    {
+      "startMs": 17000,
+      "endMs": 21098,
+      "role": "customer"
+    },
+    {
+      "startMs": 22800,
+      "endMs": 25953,
+      "role": "agent"
+    },
+    {
+      "startMs": 36000,
+      "endMs": 39592,
+      "role": "agent"
+    },
+    {
+      "startMs": 41500,
+      "endMs": 44580,
+      "role": "customer"
+    },
+    {
+      "startMs": 46000,
+      "endMs": 50466,
+      "role": "agent"
+    },
+    {
+      "startMs": 52500,
+      "endMs": 55930,
+      "role": "customer"
+    },
+    {
+      "startMs": 57500,
+      "endMs": 59207,
+      "role": "agent"
+    },
+    {
+      "startMs": 70000,
+      "endMs": 73516,
+      "role": "agent"
+    },
+    {
+      "startMs": 75500,
+      "endMs": 79899,
+      "role": "customer"
+    },
+    {
+      "startMs": 82000,
+      "endMs": 83880,
+      "role": "customer"
+    },
+    {
+      "startMs": 89000,
+      "endMs": 91560,
+      "role": "agent"
+    },
+    {
+      "startMs": 95000,
+      "endMs": 97097,
+      "role": "customer"
+    },
+    {
+      "startMs": 99500,
+      "endMs": 103345,
+      "role": "agent"
+    },
+    {
+      "startMs": 106000,
+      "endMs": 109658,
+      "role": "agent"
+    },
+    {
+      "startMs": 112000,
+      "endMs": 113694,
+      "role": "customer"
+    },
+    {
+      "startMs": 115500,
+      "endMs": 119565,
+      "role": "agent"
+    },
+    {
+      "startMs": 122500,
+      "endMs": 124329,
+      "role": "customer"
+    },
+    {
+      "startMs": 125500,
+      "endMs": 128654,
+      "role": "agent"
+    }
+  ],
+  "files": {
+    "stereo_agent_left.wav": {
+      "channels": 2,
+      "sha256": "4aa7a0259bb04d2e22ee188b2753058b1e82b27b7c2154c25f541064bb058dde"
+    },
+    "stereo_agent_right.wav": {
+      "channels": 2,
+      "sha256": "1188621013357f47ef672e3ee5706a7d69b5a57ac82e7d4a4e169ce485fdca98"
+    },
+    "dual_mono.wav": {
+      "channels": 2,
+      "sha256": "ec973f3623fcb9bdc846d7f999e329bf21f5050f08c7df63edc18d7af3d09f69"
+    },
+    "mono_mix.wav": {
+      "channels": 1,
+      "sha256": "2d58b1490d71ce14c760e27419853bf8fe3c52d5f92fb46735399ca46a6da95c"
+    }
+  }
+}
