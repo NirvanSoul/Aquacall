@@ -33,23 +33,22 @@ datos locales» en la página de inicio.
 
 Web y API en Netlify, sin servidor propio: la API es el mismo binario Axum
 ejecutado por petición dentro de una Function, con SQLite guardado en Netlify
-Blobs. Toda la web está protegida con una contraseña compartida. Decisión,
-límites y comprobaciones: [ADR-012](docs/adr/ADR-012-private-netlify-trial.md).
+Blobs. Sin contraseña: entra cualquiera con el enlace ([ADR-014](docs/adr/ADR-014-open-link-netlify.md)).
+Decisión, límites y comprobaciones: [ADR-012](docs/adr/ADR-012-private-netlify-trial.md).
 
-Despliegue desde este Mac (compila el binario Linux con `cargo-zigbuild`; la
-primera vez tarda varios minutos):
+El sitio está conectado al repositorio de GitHub: cada push a `main` despliega.
+Despliegue manual desde este Mac (compila el binario Linux con `cargo-zigbuild`;
+la primera vez tarda varios minutos):
 
 ```bash
 npx netlify-cli login
 npx netlify-cli sites:create --name aquacall-prueba     # o «link» si el sitio ya existe
-npx netlify-cli env:set AQUACALL_TRIAL_PASSWORD '<contraseña larga>'
 npx netlify-cli deploy --build                          # borrador: URL de prueba
 npx netlify-cli deploy --build --prod                   # URL definitiva
 ```
 
-Sin `AQUACALL_TRIAL_PASSWORD`, el sitio no muestra nada (503). En el navegador
-se pide usuario y contraseña: el usuario puede ser cualquiera.
-Para retirar el acceso, cambia la contraseña y vuelve a desplegar.
+Quien tenga el enlace puede ver, editar y borrar todas las auditorías: para
+retirar el acceso hay que quitar el sitio o cambiar su URL.
 
 Limitaciones de la prueba: archivos de hasta 4,25 MiB, sin diarización mono
 (marcado manual) e identidad simulada («Ver como» permite actuar como cualquier
